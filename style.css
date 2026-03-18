@@ -1,0 +1,95 @@
+/* Базові налаштування сторінки */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Біла "коробка" сайту по центру */
+.wrapper {
+    width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #cccccc;
+}
+
+/* Шапка сайту */
+.header {
+    border-bottom: 2px solid black;
+    margin-bottom: 20px;
+    overflow: hidden; /* Щоб шапка не "схлопувалася" через float */
+}
+
+.logo h1 {
+    margin-bottom: 0px; 
+}
+.logo h4 {
+    margin-top: 5px; 
+    color: #666; /* Додатково зробимо колір трішки світлішим, як на зразку */
+}
+.logo {
+    
+    float: left; /* Текст зліва */
+}
+
+.contacts {
+    float: right;
+    margin-top: 20px;
+    
+    /* Додаємо фон */
+    background-color: #cccccc; /* Світло-сірий колір */
+    padding: 10px 15px;        /* Відступи: 10px зверху/знизу, 15px з боків */
+    border-radius: 5px;        /* Закруглені кути */
+    border: 1px solid #ccc;    /* Тонка рамка навколо фону */
+}
+
+.contacts a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Основний контент */
+.main {
+    overflow: hidden; /* Обов'язково для контейнера, де є float блоки */
+}
+
+/* Ліва частина з текстом */
+.main-text {
+    width: 600px; /* Фіксована ширина */
+    float: left;  /* Притискаємо до лівого краю */
+}
+
+/* Права частина (aside) */
+.menu {
+    width: 250px; /* Вужча за основний текст */
+    float: right; /* Притискаємо до правого краю */
+    border-left: 1px solid #999999; /* Лінія розділювач */
+    padding-left: 15px;
+}
+
+/* Список посилань */
+.menu ul {
+    list-style-type: none; /* Прибираємо маркери-крапки */
+    padding: 0;
+}
+
+.menu li {
+    margin-top: 10px;
+    border-bottom: 1px solid #dddddd;
+}
+
+/* Футер внизу */
+footer {
+    clear: both; /* Скасовує дію float, щоб футер був точно знизу */
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 20px;
+    border-top: 1px solid black;
+}
+
+img{
+    border-radius: 10px;
+}
